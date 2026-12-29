@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samar Shubham — Developer Portfolio | B.Tech CS @ NST</title>
+  <meta
+    name="description"
+    content="Portfolio of Samar Shubham (sleepysam11) — 1st-Year B.Tech Computer Science student at Newton School of Technology. Building cool websites, Python tools, open-source software, and future games."
+  />
+
+  <!-- Google Fonts for Editorial Condensed + Script + Clean Sans + Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle editorial grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Top Minimal Header Bar -->
+  <header class="top-bar" id="topBar">
+    <div class="container top-bar-inner">
+      <a href="#hero" class="brand-stack" aria-label="Samar Shubham Home">
+        <span class="brand-role">CS ENGINEER · BUILDER</span>
+        <span class="brand-sub">NEWTON SCHOOL OF TECH</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Skills</a>
+        <a href="#story">Story</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="top-bar-actions">
+        <button class="utility-pill" id="openCliBtn" type="button" title="Open Interactive CLI Terminal">
+          <span class="pulse-dot"></span>
+          <span>&gt;_ CLI</span>
+        </button>
+        <button class="utility-pill utility-pill--crimson" id="openGameBtn" type="button" title="Play Mini Game">
+          <span>ARCADE</span>
+          <svg class="sparkle-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+          </svg>
+        </button>
+        <div class="availability-tag">
+          <span>OPEN TO COLLAB</span>
+          <svg class="sparkle-icon sparkle-icon--red" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <!-- Ambient Crimson Studio Glow -->
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <!-- Giant Display Backdrop -->
+      <div class="portfolio-backdrop" id="portfolioBackdrop" aria-hidden="true">
+        <span>PORTFOLIO</span>
+      </div>
+
+      <!-- Centerpiece Transparent Studio Cutout -->
+      <div class="hero-portrait-wrap">
+        <img
+          src="assets/samar-cutout.png"
+          alt="Samar Shubham — Dark Crimson Editorial Studio Portrait"
+          class="hero-portrait"
+          id="heroPortrait"
+          width="1534"
+          height="1712"
+        />
+      </div>
+
+      <!-- Foreground Editorial Grid -->
+      <div class="container hero-grid">
+        <!-- Left Intro Column -->
+        <div class="hero-left">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">
+            <span>SAMAR</span>
+            <span>SHUBHAM</span>
+          </h1>
+          <p class="hero-subtitle">
+            B.TECH CS STUDENT &amp;<br />
+            FUTURE WEB &amp; GAME DEVELOPER
+          </p>
+          <p class="hero-bio">
+            I grew up obsessed with two things: <strong>building from scratch</strong>
+            and <strong>playing games</strong>. Today I'm turning that spark into
+            sleek websites, Python tools, and open-source code — chasing my dream
+            to build great games, work with top teams, and ship work that matters.
+          </p>
+
+          <div class="hero-meta-row">
+            <span class="globe-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5" />
+                <path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19" />
+              </svg>
+              NEWTON SCHOOL OF TECHNOLOGY · B.TECH CS (Y1 · SEM 1)
+            </span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn-editorial btn-editorial--primary">
+              <span>VIEW PROJECTS</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              href="https://github.com/sleepysam11"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-editorial btn-editorial--ghost"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12Z" />
+              </svg>
+              <span>GITHUB</span>
+            </a>
+            <a
+              href="assets/Samar_Shubham_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-editorial btn-editorial--ghost"
+            >
+              <span>RESUME PDF</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Callout & Metrics Column -->
+        <div class="hero-right">
+          <div class="floating-tagline">
+            <span class="sparkle-badge" aria-hidden="true">
+              <svg class="sparkle-icon" viewBox="0 0 24 24">
+                <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+              </svg>
+            </span>
+            <p>
+              Powered by Python, HTML, CSS, CLI &amp; Git — building cool
+              websites &amp; future game worlds.
+            </p>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" id="ghContribs">46+</span>
+              <span class="stat-label">GITHUB<br />CONTRIBUTIONS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" id="ghRepos">11</span>
+              <span class="stat-label">PUBLIC<br />REPOSITORIES</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">Y1·S1</span>
+              <span class="stat-label">B.TECH CS<br />NEWTON SCHOOL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-title">SELECTED PROJECTS</h2>
+          <button class="view-all-btn" id="toggleAllProjectsBtn" type="button" aria-expanded="false">
+            <span id="toggleAllProjectsLabel">VIEW ALL PROJECTS &amp; LABS</span>
+            <span class="arrow-glyph" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Card 01: ExForge -->
+          <article class="project-card reveal" data-project="exforge" tabindex="0" role="button" aria-label="Open ExForge project details">
+            <div class="project-visual project-visual--exforge">
+              <div class="mock-window">
+                <div class="mock-window-bar">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">ex-forge // pr-inspector</span>
+                  <span class="mock-pill">MLH HACKATHON</span>
+                </div>
+                <div class="mock-exforge-body">
+                  <div class="mock-sidebar">
+                    <div class="mock-logo-tag">⚡ EXFORGE</div>
+                    <div class="mock-nav-pill active">Diff Split View</div>
+                    <div class="mock-nav-pill">AST Function Map</div>
+                    <div class="mock-nav-pill">Export .patch</div>
+                  </div>
+                  <div class="mock-diff-pane">
+                    <div class="mock-code-line removed">- return raw_diff.split()</div>
+                    <div class="mock-code-line added">+ return parse_ast_hunks(diff)</div>
+                    <div class="mock-code-line neutral">  # Gemma 2 + Llama 3.1 Review</div>
+                    <div class="mock-ai-chip">✦ Patch Ready · 0 Edge Issues</div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-hover-badge">CLICK TO INSPECT</div>
+            </div>
+            <div class="project-meta">
+              <span class="project-index">01</span>
+              <div class="project-titles">
+                <h3>EXFORGE</h3>
+                <p>AI PR REVIEW DASHBOARD · DEVFORGE × MLH</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Card 02: CRT ASCII Skyline -->
+          <article class="project-card reveal" data-project="skyline" tabindex="0" role="button" aria-label="Open CRT ASCII Skyline project details">
+            <div class="project-visual project-visual--skyline">
+              <div class="mock-window mock-window--skyline">
+                <div class="mock-window-bar">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">skyline_crt.py · 24.0 fps</span>
+                  <span class="mock-pill">PYTHON ART</span>
+                </div>
+                <div class="skyline-gif-wrap">
+                  <img
+                    src="assets/crt-skyline.gif"
+                    alt="Animated CRT ASCII Skyline Python generative art"
+                    class="skyline-gif"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="project-hover-badge">CLICK TO INSPECT</div>
+            </div>
+            <div class="project-meta">
+              <span class="project-index">02</span>
+              <div class="project-titles">
+                <h3>CRT ASCII SKYLINE</h3>
+                <p>GENERATIVE PYTHON · BAYER DITHER &amp; CRT</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Card 03: Velvet & Neko Bots (Private Repo Showcase) -->
+          <article class="project-card reveal" data-project="velvet" tabindex="0" role="button" aria-label="Open Velvet and Neko Bots project details">
+            <div class="project-visual project-visual--velvet">
+              <div class="mock-window">
+                <div class="mock-window-bar">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">velvet-neko-bots // discord.js</span>
+                  <span class="mock-pill">PRIVATE REPO</span>
+                </div>
+                <div class="mock-velvet-body">
+                  <div class="velvet-status-row">
+                    <span class="velvet-online"><i class="velvet-dot"></i> DUAL BOT ENGINE</span>
+                    <span class="velvet-badge">24/7 DOCKER · /health</span>
+                  </div>
+                  <div class="velvet-cmd-list">
+                    <div class="velvet-cmd-row">
+                      <span class="velvet-slash">/setup-server</span>
+                      <span class="velvet-desc">AutoMod Sync · Roles · Tickets · XP</span>
+                    </div>
+                    <div class="velvet-cmd-row">
+                      <span class="velvet-slash">/proxy</span>
+                      <span class="velvet-desc">Owner Auto-Reply · Repost · Raid Guard</span>
+                    </div>
+                  </div>
+                  <div class="velvet-footer-tags">
+                    <span>discord.js v14</span>
+                    <span>AutoMod</span>
+                    <span>Petals Economy</span>
+                    <span>Voice Notes</span>
+                  </div>
+                </div>
+              </div>
+              <div class="project-hover-badge">CLICK TO INSPECT</div>
+            </div>
+            <div class="project-meta">
+              <span class="project-index">03</span>
+              <div class="project-titles">
+                <h3>VELVET &amp; NEKO BOTS</h3>
+                <p>DISCORD AUTOMATION · SECURITY &amp; COMMUNITY</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Expandable All Projects Drawer -->
+        <div class="all-projects-drawer" id="allProjectsDrawer" hidden>
+          <div class="drawer-header">
+            <span class="micro-kicker">// MORE REPOSITORIES &amp; LOCAL ENGINEERING BUILDS</span>
+            <span class="drawer-hint">Verified from GitHub (sleepysam11) &amp; local Python labs</span>
+          </div>
+          <div class="drawer-grid">
+            <button class="mini-project-card" data-project="asciistudio" type="button">
+              <div class="mini-card-top">
+                <span class="mini-tag">6 PYTHON ARTWORKS</span>
+                <span>04 ↗</span>
+              </div>
+              <h4>ASCII Art Studio</h4>
+              <p>Crimson Dragon Eye, Seasonal Lakeside, Eyes Draw-In, Cat Lights, Gift Kitten &amp; Starry Night Digits.</p>
+            </button>
+
+            <button class="mini-project-card" data-project="bouquet" type="button">
+              <div class="mini-card-top">
+                <span class="mini-tag">INTERACTIVE 3D CANVAS</span>
+                <span>05 ↗</span>
+              </div>
+              <h4>Particle Flower Bouquet</h4>
+              <p>Live 3D HTML5 point-cloud bouquet with 7 presets (Hydrangea, Rose, Lily, Lotus, Sunflower, Lavender, Mixed).</p>
+            </button>
+
+            <button class="mini-project-card" data-project="detective" type="button">
+              <div class="mini-card-top">
+                <span class="mini-tag">PYTHON &amp; CLI</span>
+                <span>06 ↗</span>
+              </div>
+              <h4>Digital Detective</h4>
+              <p>9-mission CS systems, Terminal, Python number converter, OS, Git &amp; networking repo.</p>
+            </button>
+
+            <button class="mini-project-card" data-project="gitextras" type="button">
+              <div class="mini-card-top">
+                <span class="mini-tag">OPEN SOURCE PRs</span>
+                <span>07 ↗</span>
+              </div>
+              <h4>Git Extras (5 PRs)</h4>
+              <p>Forked tj-git-extras and opened PRs #21–#25 on nst-org covering CLI docs, verification &amp; edge cases.</p>
+            </button>
+
+            <a
+              href="https://github.com/firstcontributions/first-contributions/pull/124925"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mini-project-card"
+            >
+              <div class="mini-card-top">
+                <span class="mini-tag">MERGED OSS PR</span>
+                <span>↗</span>
+              </div>
+              <h4>First Contributions (#124925)</h4>
+              <p>Merged open-source Pull Request to firstcontributions/first-contributions practicing collaborative Git workflows.</p>
+            </a>
+
+            <button class="mini-project-card mini-project-card--interactive" id="drawerGameTrigger" type="button">
+              <div class="mini-card-top">
+                <span class="mini-tag">PLAYABLE IN BROWSER</span>
+                <span>🎮 PLAY</span>
+              </div>
+              <h4>Crimson Pulse Arcade</h4>
+              <p>Built-in HTML5 Canvas reflex mini-game honoring my childhood love for games. Click to play right here!</p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-COLUMN CORE EDITORIAL SECTION (Matching Reference Rhythm) -->
+    <section class="section credentials-section" id="credentials">
+      <div class="container credentials-grid">
+        <!-- Column 1: Education & Skills -->
+        <div class="cred-col reveal">
+          <h2 class="section-title">EDUCATION &amp; SKILLS</h2>
+
+          <div class="sub-block">
+            <h3 class="crimson-kicker">EDUCATION</h3>
+            <div class="edu-entry">
+              <div class="edu-row">
+                <strong>B.Tech in Computer Science</strong>
+                <span class="edu-year">2026 – 2030</span>
+              </div>
+              <p class="edu-school">Newton School of Technology · Year 1, Semester 1</p>
+            </div>
+            <div class="edu-entry">
+              <div class="edu-row">
+                <strong>Hackathons &amp; Open Source</strong>
+                <span class="edu-year">2026</span>
+              </div>
+              <p class="edu-school">DevForge × Hacktoberfest (MLH) &amp; GitHub (sleepysam11)</p>
+            </div>
+          </div>
+
+          <div class="sub-block">
+            <h3 class="crimson-kicker">CURRENT TOOLKIT</h3>
+            <p class="skill-helper" id="skillHelper">Click any skill to inspect how I apply it:</p>
+            <div class="skills-wall" id="skillsWall">
+              <button type="button" class="skill-chip active" data-skill="python">PYTHON</button>
+              <button type="button" class="skill-chip" data-skill="html">HTML5</button>
+              <button type="button" class="skill-chip" data-skill="css">CSS3</button>
+              <button type="button" class="skill-chip" data-skill="cli">CLI / TERMINAL</button>
+              <button type="button" class="skill-chip" data-skill="git">GIT</button>
+              <button type="button" class="skill-chip" data-skill="github">GITHUB</button>
+              <button type="button" class="skill-chip" data-skill="bots">DISCORD.JS (BOTS)</button>
+              <button type="button" class="skill-chip" data-skill="web">UI / WEB DESIGN</button>
+              <button type="button" class="skill-chip" data-skill="games">GAME DEV (GOAL)</button>
+            </div>
+            <div class="skill-detail-box" id="skillDetailBox">
+              <strong>PYTHON:</strong> Writing CLI utilities, number converters, automation scripts, and backend logic (used in Digital Detective &amp; ExForge).
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Build Process (01-05 Connected Vertical Timeline) -->
+        <div class="cred-col reveal">
+          <h2 class="section-title">WORK PROCESS</h2>
+
+          <ol class="process-timeline">
+            <li class="process-step">
+              <span class="step-num">01</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <circle cx="11" cy="11" r="6.5" />
+                  <path d="M16 16l4.5 4.5" />
+                </svg>
+              </span>
+              <div class="step-body">
+                <h4>EXPLORE</h4>
+                <p>Breaking down the problem, studying real tools, and sparking an ambitious idea.</p>
+              </div>
+            </li>
+
+            <li class="process-step">
+              <span class="step-num">02</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.85c.65.48 1.1 1.2 1.2 2.15h4.6c.1-.95.55-1.67 1.2-2.15A6 6 0 0 0 12 3Z" />
+                </svg>
+              </span>
+              <div class="step-body">
+                <h4>ARCHITECT</h4>
+                <p>Structuring clean HTML layouts, logic flows, and user-first project structure.</p>
+              </div>
+            </li>
+
+            <li class="process-step">
+              <span class="step-num">03</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5Z" />
+                </svg>
+              </span>
+              <div class="step-body">
+                <h4>STYLE &amp; CRAFT</h4>
+                <p>Designing bold, aesthetic CSS interfaces with typography and sharp contrast.</p>
+              </div>
+            </li>
+
+            <li class="process-step">
+              <span class="step-num">04</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" />
+                </svg>
+              </span>
+              <div class="step-body">
+                <h4>CODE IN PYTHON &amp; CLI</h4>
+                <p>Building reliable logic, navigating fast via terminal, and tracking every step in Git.</p>
+              </div>
+            </li>
+
+            <li class="process-step">
+              <span class="step-num">05</span>
+              <span class="step-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                  <path d="M21 3L10 14M21 3l-6.5 18-3.8-7.7L3 9.5 21 3Z" />
+                </svg>
+              </span>
+              <div class="step-body">
+                <h4>SHIP &amp; LEVEL UP</h4>
+                <p>Pushing to GitHub, opening Pull Requests, learning from feedback, and aiming higher.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Column 3: Crimson Quote Card with Custom Signature -->
+        <aside class="quote-card reveal">
+          <div class="quote-card-glow" aria-hidden="true"></div>
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <blockquote class="quote-text">
+            Since I was a kid, I loved building things and playing games. Now I
+            write code to turn that spark into cool websites, games, and
+            real products for the world.
+          </blockquote>
+
+          <!-- Custom Flowing SVG Signature -->
+          <div class="signature-wrap" aria-label="Samar Signature">
+            <svg viewBox="0 0 240 72" fill="none" class="signature-svg">
+              <path
+                d="M22 48 C18 28, 52 14, 58 26 C62 35, 24 44, 34 54 C42 62, 66 44, 72 36 C78 28, 70 48, 79 47 C88 46, 94 31, 98 35 C101 38, 95 49, 102 48 C109 47, 114 33, 120 35 C124 36, 120 48, 127 47 C135 46, 141 32, 149 36 C155 39, 149 48, 157 46 C167 44, 174 28, 184 32 C191 35, 182 47, 195 44 C205 42, 218 37, 228 36"
+                stroke="#F5F5F7"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M44 60 C95 53, 155 50, 215 52"
+                stroke="#E11D2E"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                opacity="0.85"
+              />
+            </svg>
+          </div>
+
+          <div class="quote-footer">
+            <p>LET'S BUILD SOMETHING<br />GREAT FOR THIS WORLD.</p>
+            <svg class="sparkle-icon sparkle-icon--red" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- WHY THIS CAREER & HOBBIES SECTION -->
+    <section class="section story-hobbies-section" id="story">
+      <div class="container">
+        <div class="section-header-row">
+          <h2 class="section-title">THE SPARK &amp; BEYOND CODE</h2>
+          <span class="header-note">Y1 · SEM 1 ORIGIN STORY &amp; FUEL</span>
+        </div>
+
+        <div class="story-hobbies-grid">
+          <!-- Why I Chose This Career & Dream -->
+          <article class="story-card reveal">
+            <span class="crimson-kicker">01 // WHY I CHOSE COMPUTER SCIENCE</span>
+            <h3 class="editorial-display-sm">
+              FROM PLAYING GAMES TO BUILDING WORLDS
+            </h3>
+            <p class="story-copy">
+              Ever since I was a kid, I have always been hooked on two things:
+              <strong>building something from scratch</strong> and
+              <strong>playing games</strong>. That curiosity led me straight to
+              Computer Science at <strong>Newton School of Technology</strong>.
+            </p>
+            <p class="story-copy">
+              Right now I am sharpening my core foundations in
+              <strong>Python, HTML, CSS, CLI, and Git</strong> — step by step
+              turning that childhood excitement into my career. My dream is to
+              become a skilled developer, design ultra-cool websites, ship
+              memorable projects or games, and collaborate with a great tech
+              company to build something genuinely impactful for the world.
+            </p>
+
+            <div class="vision-pillars">
+              <div class="vision-pill">
+                <span class="vision-num">01</span>
+                <span>COOL WEBSITES</span>
+              </div>
+              <div class="vision-pill">
+                <span class="vision-num">02</span>
+                <span>GREAT COMPANIES</span>
+              </div>
+              <div class="vision-pill">
+                <span class="vision-num">03</span>
+                <span>GAMES &amp; IMPACT</span>
+              </div>
+            </div>
+
+            <div class="story-actions">
+              <button type="button" class="btn-editorial btn-editorial--primary" id="storyPlayGameBtn">
+                <span>PLAY BUILT-IN MINI GAME</span>
+                <span aria-hidden="true">▶</span>
+              </button>
+              <button type="button" class="btn-editorial btn-editorial--ghost" id="storyCliBtn">
+                <span>RUN `whoami` IN CLI</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Hobbies Bento Grid -->
+          <article class="hobbies-card reveal" id="hobbies">
+            <span class="crimson-kicker">02 // HOBBIES &amp; ENERGY</span>
+            <h3 class="editorial-display-sm">WHAT MOVES ME OFF-SCREEN</h3>
+
+            <div class="hobbies-grid">
+              <div class="hobby-tile">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M9 18V5l12-2v13" />
+                    <circle cx="6" cy="18" r="3" />
+                    <circle cx="18" cy="16" r="3" />
+                  </svg>
+                </span>
+                <h4>MUSIC</h4>
+                <p>Soundtracks &amp; rhythms that keep deep-focus coding flowing.</p>
+              </div>
+
+              <div class="hobby-tile">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <circle cx="12" cy="12" r="9.5" />
+                    <polygon points="12 7 16 10 14.5 15 9.5 15 8 10" />
+                  </svg>
+                </span>
+                <h4>FOOTBALL</h4>
+                <p>Fast pace, team chemistry, and sharp tactical instincts on the pitch.</p>
+              </div>
+
+              <div class="hobby-tile">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M13 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM7 21l3-6 3 2 2 4M9 10l4-2 3 3 3-1" />
+                  </svg>
+                </span>
+                <h4>RUNNING</h4>
+                <p>Building stamina, clearing the mind, and chasing daily consistency.</p>
+              </div>
+
+              <div class="hobby-tile">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+                  </svg>
+                </span>
+                <h4>NEW THINGS</h4>
+                <p>Always experimenting with fresh tools, ideas, and unfamiliar challenges.</p>
+              </div>
+
+              <div class="hobby-tile">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5Z" />
+                  </svg>
+                </span>
+                <h4>TRAVELLING</h4>
+                <p>Exploring new places, landscapes, and stories beyond routine.</p>
+              </div>
+
+              <div class="hobby-tile">
+                <span class="hobby-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <path d="M5 8l6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6" />
+                  </svg>
+                </span>
+                <h4>NEW LANGUAGES</h4>
+                <p>Curious about both spoken languages across cultures and code syntax.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / LET'S WORK TOGETHER -->
+    <footer class="footer-section" id="contact">
+      <div class="container footer-grid">
+        <!-- Left CTA Block -->
+        <div class="footer-left reveal">
+          <h2 class="footer-heading">
+            LET'S WORK<br />
+            TOGETHER
+            <svg class="sparkle-icon sparkle-icon--red footer-sparkle" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+            </svg>
+          </h2>
+          <p class="footer-sub">
+            Open to cool web collaborations, hackathons, game prototypes, and
+            internship opportunities. Let's build something unforgettable.
+          </p>
+
+          <div class="footer-btn-group">
+            <a href="mailto:samar.shubham1817@gmail.com" class="pill-cta">
+              <span class="pill-circle" aria-hidden="true">→</span>
+              <span>GET IN TOUCH</span>
+            </a>
+            <a
+              href="assets/Samar_Shubham_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="copy-email-btn"
+            >
+              RESUME PDF ↗
+            </a>
+            <button type="button" class="copy-email-btn" id="copyEmailBtn">
+              COPY EMAIL
+            </button>
+          </div>
+        </div>
+
+        <!-- Center Contact Rows -->
+        <div class="footer-contacts reveal">
+          <a href="mailto:samar.shubham1817@gmail.com" class="contact-row">
+            <span class="contact-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" />
+              </svg>
+            </span>
+            <span>samar.shubham1817@gmail.com</span>
+          </a>
+
+          <a
+            href="https://github.com/sleepysam11"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-row"
+          >
+            <span class="contact-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <circle cx="12" cy="12" r="9.5" />
+                <path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19" />
+              </svg>
+            </span>
+            <span>github.com/sleepysam11</span>
+          </a>
+
+          <div class="contact-row contact-row--static">
+            <span class="contact-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M22 10L12 5 2 10l10 5 10-5ZM6 12.5v4.5c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5" />
+              </svg>
+            </span>
+            <span>Newton School of Technology · B.Tech CS (Y1 S1)</span>
+          </div>
+
+          <div class="contact-row contact-row--static">
+            <span class="contact-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                <path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 1 1 13 0c0 5.2-6.5 11-6.5 11Z" />
+                <circle cx="12" cy="10" r="2.2" />
+              </svg>
+            </span>
+            <span>India · Building for the World</span>
+          </div>
+        </div>
+
+        <!-- Right Laptop Showcase -->
+        <div class="footer-visual reveal">
+          <div class="laptop-frame">
+            <img
+              src="assets/laptop-showcase.jpg"
+              alt="Dark Crimson Developer Laptop Showcase"
+              class="laptop-img"
+              loading="lazy"
+            />
+            <div class="laptop-overlay-text">
+              <span>CODE.</span>
+              <span>BUILD.</span>
+              <span class="accent">IMPACT.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom-bar">
+        <span>© 2026 SAMAR SHUBHAM · BUILT WITH HTML, CSS &amp; VANILLA JS</span>
+        <span>GITHUB: SLEEPYSAM11</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- PROJECT CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeProjectModal" type="button" aria-label="Close project details">✕</button>
+      <div class="modal-kicker" id="modalKicker">01 // PROJECT</div>
+      <h3 class="modal-title" id="modalTitle">ExForge</h3>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-highlights" id="modalHighlights"></div>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-actions" id="modalActions">
+        <a id="modalLink" href="https://github.com/sleepysam11" target="_blank" rel="noopener noreferrer" class="btn-editorial btn-editorial--primary">
+          <span>OPEN ON GITHUB</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a id="modalDemoLink" href="bouquet/" target="_blank" rel="noopener noreferrer" class="btn-editorial btn-editorial--ghost" hidden>
+          <span>OPEN LIVE DEMO</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE CLI MODAL -->
+  <div class="modal-backdrop" id="cliModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-dialog--terminal" role="dialog" aria-modal="true" aria-labelledby="cliModalTitle">
+      <div class="terminal-topbar">
+        <div class="mock-dots"><i></i><i></i><i></i></div>
+        <span id="cliModalTitle">samar@nst-dev: ~/portfolio (zsh)</span>
+        <button class="modal-close modal-close--inline" id="closeCliModal" type="button" aria-label="Close CLI">✕</button>
+      </div>
+      <div class="cli-output" id="cliOutput">
+        <div class="cli-line cli-crimson">Welcome to Samar Shubham's Interactive Developer Shell.</div>
+        <div class="cli-line">Type <span class="cli-highlight">help</span>, <span class="cli-highlight">whoami</span>, <span class="cli-highlight">skills</span>, <span class="cli-highlight">projects</span>, <span class="cli-highlight">story</span>, <span class="cli-highlight">hobbies</span>, <span class="cli-highlight">dream</span>, <span class="cli-highlight">play</span>, or <span class="cli-highlight">clear</span>.</div>
+      </div>
+      <div class="cli-quick-chips">
+        <button type="button" class="cli-chip" data-cmd="whoami">whoami</button>
+        <button type="button" class="cli-chip" data-cmd="projects">projects</button>
+        <button type="button" class="cli-chip" data-cmd="story">story</button>
+        <button type="button" class="cli-chip" data-cmd="hobbies">hobbies</button>
+        <button type="button" class="cli-chip" data-cmd="dream">dream</button>
+        <button type="button" class="cli-chip" data-cmd="play">play</button>
+      </div>
+      <form class="cli-input-bar" id="cliForm">
+        <span class="cli-prompt">samar@nst:~$</span>
+        <input
+          type="text"
+          id="cliInput"
+          placeholder="type a command (e.g. help)..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="submit">RUN</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MINI ARCADE GAME MODAL ("CRIMSON PULSE") -->
+  <div class="modal-backdrop" id="gameModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-dialog--game" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle">
+      <div class="terminal-topbar">
+        <span class="crimson-kicker" id="gameModalTitle" style="margin:0">ARCADE // CRIMSON PULSE</span>
+        <div class="game-hud">
+          <span>SCORE: <strong id="gameScore">0</strong></span>
+          <span>BEST: <strong id="gameBest">0</strong></span>
+        </div>
+        <button class="modal-close modal-close--inline" id="closeGameModal" type="button" aria-label="Close Mini Game">✕</button>
+      </div>
+      <p class="game-instructions">
+        Move with <strong>← →</strong> / <strong>A D</strong> or mouse/touch to dodge crimson shards and catch white code sparks!
+      </p>
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="520" height="320"></canvas>
+        <div class="game-overlay" id="gameOverlay">
+          <h4 id="gameOverlayTitle">READY TO PLAY?</h4>
+          <p id="gameOverlayMsg">Built as a tribute to the games that inspired my CS journey.</p>
+          <button type="button" class="btn-editorial btn-editorial--primary" id="startGameBtn">
+            START RUN
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

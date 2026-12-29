@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Particle Flower Bouquet — Interactive 3D HTML Canvas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bouquetCanvas"></canvas>
+
+  <header class="hud-top">
+    <div class="hud-title">
+      <span class="hud-kicker">SAMAR SHUBHAM · 3D POINT CLOUD</span>
+      <h1 id="presetHeading">Hydrangea Bouquet</h1>
+    </div>
+    <div class="hud-controls">
+      <button type="button" class="hud-btn" id="toggleSpinBtn">Pause Spin</button>
+      <button type="button" class="hud-btn" id="resetViewBtn">Reset View</button>
+      <a href="https://github.com/sleepysam11/particle-flower-bouquet" target="_blank" rel="noopener noreferrer" class="hud-btn hud-btn--link">GitHub ↗</a>
+    </div>
+  </header>
+
+  <p class="hud-hint">Drag to rotate · Scroll to zoom · Choose a preset below</p>
+
+  <nav class="preset-bar" id="presetBar" aria-label="Flower Bouquet Presets">
+    <button type="button" class="preset-pill" data-preset="lily">Lily</button>
+    <button type="button" class="preset-pill" data-preset="rose">Rose</button>
+    <button type="button" class="preset-pill" data-preset="lotus">Lotus</button>
+    <button type="button" class="preset-pill" data-preset="sunflower">Sunflower</button>
+    <button type="button" class="preset-pill" data-preset="lavender">Lavender</button>
+    <button type="button" class="preset-pill active" data-preset="hydrangea">Hydrangea</button>
+    <button type="button" class="preset-pill" data-preset="mixed">Mixed Bouquet</button>
+  </nav>
+
+  <script src="bouquet.js"></script>
+</body>
+</html>
